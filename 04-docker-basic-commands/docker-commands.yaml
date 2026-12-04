@@ -1,0 +1,10 @@
+# Commands of the section "A Container is a Software Process - Let's Prove It"
+
+$ docker create --name my_container nginx:latest
+$ docker images
+$ docker ps
+$ docker ps -a
+$ docker start my_container
+$ docker ps
+$ ps aux | grep my_container
+$ docker stop my_container
