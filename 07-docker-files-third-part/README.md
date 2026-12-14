@@ -771,3 +771,11 @@ In this part, we learned how to organize and configure images.
 - Docker expands variables in instructions such as `WORKDIR` and `COPY` at build time. In `CMD` exec form, a shell (`sh -c`) is needed to expand them at runtime; use `exec` so the application becomes PID 1.
 - Never store secrets in `ENV`: they are visible with `docker image inspect` and `docker history`.
 - `LABEL` adds metadata, inherited from the base image, that you can use to identify and filter images and containers.
+
+---
+
+<p align="right">
+  <a href="../08-how-to-write-good-dockerfiles/README.md">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>

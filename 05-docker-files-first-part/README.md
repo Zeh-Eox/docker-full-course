@@ -926,3 +926,11 @@ We have learned how to create Dockerfiles, build custom images, understand image
 We have also seen how the build context works, how it differs from the location of the Dockerfile, and how to explore the composition of our images with `docker history`.
 
 In the next part, we will learn how to **copy files into images and expose application data**, using additional Dockerfile instructions.
+
+---
+
+<p align="right">
+  <a href="../06-docker-files-second-part/README.md">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>

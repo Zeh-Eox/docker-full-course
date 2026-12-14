@@ -512,3 +512,11 @@ docker rm -f arch_demo
 - **runc** creates **namespaces** (what the container sees) and **cgroups** (what it can use), starts the process, and exits.
 - The **shim** stays as the container's parent process, which allows containerd and dockerd to restart without killing containers.
 - The **OCI** standards make images and runtimes interoperable between Docker, Podman, Kubernetes, and other tools.
+
+---
+
+<p align="right">
+  <a href="../03-setting-up-docker/README.md">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>

@@ -792,3 +792,11 @@ The most important principles to remember are:
 A well-written Dockerfile makes applications easier to build, distribute, deploy, and maintain.
 
 You can now challenge yourself with the following [exercises](./Practice.md).
+
+---
+
+<p align="right">
+  <a href="#">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>

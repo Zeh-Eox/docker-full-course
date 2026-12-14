@@ -680,3 +680,11 @@ In this part, we learned how to bring an application's files into an image and h
 - `ADD` adds automatic extraction of local tar archives and remote downloads. Prefer `COPY` unless you need these features, and verify remote downloads with a checksum.
 
 In the next part, we will learn more Dockerfile instructions to configure the image environment and working directory, such as `WORKDIR` and `ENV`.
+
+---
+
+<p align="right">
+  <a href="../07-docker-files-third-part/README.md">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>

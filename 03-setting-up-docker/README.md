@@ -500,3 +500,11 @@ Here is what some of these directories are used for:
 The exact directory structure may vary depending on your Docker version and storage configuration.
 
 **Important:** On newer Docker installations using the containerd image store, some image and snapshot data may be stored under `/var/lib/containerd` instead of the traditional Docker data directory.
+
+---
+
+<p align="right">
+  <a href="../04-docker-basic-commands/README.md">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>

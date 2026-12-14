@@ -266,3 +266,11 @@ Several technologies are available for creating and running containers.
 - **CRI-O:** A lightweight container runtime designed specifically for Kubernetes.
 
 **Note:** Docker Engine, containerd, and CRI-O are not exactly the same type of technology. They operate at different levels of the container ecosystem.
+
+---
+
+<p align="right">
+  <a href="../02-docker-architecture/README.md">
+    <img src="https://img.shields.io/badge/Next%20%E2%86%92-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Next" />
+  </a>
+</p>
