@@ -19,6 +19,7 @@ This course is based on the [freeCodeCamp Docker Full Course on YouTube](https:/
 8.  [How to Write Good Dockerfiles](08-how-to-write-good-dockerfiles/README.md)
 9.  [Docker Images & Docker Registry](09-docker-images-and-docker-registry/README.md)
 10. [Docker Networking](10-docker-networking/README.md)
+11. [Persisting Data in Containers](11-persisting-data-in-containers/README.md)
 
 ## Contributing
 
