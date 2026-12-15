@@ -17,6 +17,8 @@ This course is based on the [freeCodeCamp Docker Full Course on YouTube](https:/
 6.  [Dockerfiles — Part 2: EXPOSE, COPY & ADD](06-docker-files-second-part/README.md)
 7.  [Dockerfiles — Part 3: WORKDIR, ENV & LABEL](07-docker-files-third-part/README.md)
 8.  [How to Write Good Dockerfiles](08-how-to-write-good-dockerfiles/README.md)
+9.  [Docker Images & Docker Registry](09-docker-images-and-docker-registry/README.md)
+10. [Docker Networking](10-docker-networking/README.md)
 
 ## Contributing
 
